@@ -14,12 +14,12 @@
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=geetaishsingh&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=geetaishsingh&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=geetaishsingh&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=geetaishsingh&layout=compact&theme=tokyonight)
 
 ---
 
@@ -30,12 +30,9 @@
 </p>
 
 ---
-
 ## 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=geetaishsingh&theme=tokyonight&no-frame=true" />
-</p>
+![Trophies](https://github-profile-trophy.vercel.app/?username=geetaishsingh&theme=tokyonight)
 
 ---
 
